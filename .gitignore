@@ -1,0 +1,19 @@
+
+# Generated/ignored artifacts
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Build and packaging
+dist/
+build/
+*.egg-info/
+
+# Environment
+.env
+
+# Misc
+.DS_Store
+
+## AGENT GUIDE
+AGENTS.md
