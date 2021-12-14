@@ -1,0 +1,30 @@
+[
+  {
+    "tx_hash": "tx-alpha-1",
+    "channel": "relay-1",
+    "amount": 1200,
+    "timestamp": 1636483205,
+    "counterparty": "alpha"
+  },
+  {
+    "tx_hash": "tx-beta-1",
+    "channel": "relay-1",
+    "amount": 1500,
+    "timestamp": 1636570408,
+    "counterparty": "beta"
+  },
+  {
+    "tx_hash": "tx-gamma-1",
+    "channel": "cross",
+    "amount": 450,
+    "timestamp": 1636656803,
+    "counterparty": "gamma"
+  },
+  {
+    "tx_hash": "tx-alpha-2",
+    "channel": "relay-1",
+    "amount": 900,
+    "timestamp": 1636743207,
+    "counterparty": "alpha"
+  }
+]
