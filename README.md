@@ -25,3 +25,13 @@ A lightweight solo project that sketches a ledger observability utility for priv
 - Flesh out a `PulseTracker` that accepts ledger snapshots.
 - Add helpers for heuristic scoring and trend detection.
 - Write tests that validate aggregated output and CLI helpers.
+
+## Usage Notes
+
+1. Read the JSON fixtures under `tests/fixtures` to see the shape of payloads that `PulseTracker.ingest` expects.
+2. Use the exported helper functions (`channel_average`, `coherence_index`, `flag_unusual_channels`) to derive health signals.
+3. Call `format_summary_lines` from the CLI helpers to render a concise, human-readable digest.
+
+## Fixtures
+
+Fixture files mirror the lightweight, solo-project style of the tracker and make it easy to rehydrate the state inside a REPL or unit test.
