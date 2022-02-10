@@ -3,6 +3,7 @@ from ledger_pulse import (
     channel_average,
     coherence_index,
     flag_unusual_channels,
+    format_summary_lines,
 )
 
 
@@ -79,3 +80,13 @@ def test_aggregator_helpers_flag_high_risk_channel() -> None:
     summary = tracker.summary()
     low_trust = flag_unusual_channels(summary.channel_balance, summary.trust_scores)
     assert "shadow-net" in low_trust
+
+
+def test_cli_format_highlights_flags() -> None:
+    tracker = PulseTracker()
+    for payload in SAMPLE_TRANSACTIONS:
+        tracker.ingest(payload)
+
+    summary = tracker.summary()
+    report = list(format_summary_lines(summary))
+    assert any("Flagged channels" in line for line in report)
